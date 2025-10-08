@@ -1,0 +1,10 @@
+:root{--gold:#D4AF37}
+body{font-family:system-ui,Arial,Helvetica,sans-serif;margin:0;color:#111}
+.container{max-width:980px;margin:16px auto;padding:12px}
+.nav{background:var(--gold);color:#fff;padding:10px}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto}
+.card{background:#fff;border:1px solid #eee;padding:12px;margin-bottom:10px;border-radius:6px}
+.exercise{padding:8px;border-top:1px dashed #eee;margin-top:8px}
+input{display:block;padding:8px;margin:6px 0;width:100%;max-width:400px}
+button{background:var(--gold);color:#fff;padding:8px 12px;border:0;border-radius:6px;cursor:pointer}
+a{color:var(--gold)}
